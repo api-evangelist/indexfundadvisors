@@ -64,17 +64,79 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Indexfundadvisors is a financial services firm that appears in the secondary‑market segment, offering advisory and investment solutions related to index‑based funds. Public information about the company is limited, and it is currently represented in the API Evangelist catalog as a stub pending further profiling. The organization’s online presence is not publicly verifiable at this time, and no official website or documentation endpoints have been confirmed.
+Indexfundadvisors is a financial services firm that provides advisory and investment solutions focused on index‑based fund strategies. The company offers portfolio construction, risk management, and client reporting tools designed for institutional and high‑net‑worth investors. While its public web presence is limited, the organization positions itself as a specialist in passive investment products and aims to simplify index fund selection and management for its clientele.
 
-**Areas:** Finance · Investment · Advisory · Index Funds · Secondary Market
+**Areas:** Wealth Management · Financial Planning · Tax Services · Outsourced CIO · Retirement Plans · Investment Management · Fiduciary Services
 
 ## Indexfundadvisors on APIs.io
 
 Everything profiled for Indexfundadvisors is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/indexfundadvisors/](https://apis.io/providers/indexfundadvisors/)** — or go straight to one of the APIs or properties below.
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Indexfundadvisors Domain Security](https://apis.io/security/indexfundadvisors/indexfundadvisors-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://ifa.com)
+- [Terms of service](https://www.ifa.com/disclosures/terms)
+- [Privacy policy](https://www.ifa.com/app/privacy-policy)
+
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/indexfundadvisors/](https://apis.io/providers/indexfundadvisors/).
+**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-05
+
+| Facet | Score |
+|---|---|
+| Discoverability | 26.8 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 0.0 |
+| Access clarity | 0.0 |
+
+**Agent readiness 0.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/indexfundadvisors/](https://apis.io/providers/indexfundadvisors/).
 
 ## How this profile is made
 
